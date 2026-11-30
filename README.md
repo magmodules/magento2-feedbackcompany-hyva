@@ -3,6 +3,8 @@
 
 # The Feedback Company Hyvä Compatibility plugin
 
+> **Supports Feedback Company's current API.** From version 1.2.0 this plugin works with [Magmodules The Feedback Company Reviews](https://www.magmodules.eu/magento2-feedbackcompany-reviews.html) 1.10.0 and later, which connects to the current Feedback Company API and its ten-point review scores.
+
 The Feedback Company plugin for Magento is a powerful integration that seamlessly connects the renowned review platform, The Feedback Company, with Magento. This plugin offers comprehensive functionality to enhance your online store's reputation management and streamline the customer feedback process. With its compatibility with the Hyva theme, the plugin ensures a smooth and seamless user experience while incorporating the robust features of The Feedback Company platform.
 
 
