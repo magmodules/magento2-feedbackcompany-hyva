@@ -66,7 +66,7 @@ $heroicons = $viewModels->require(HeroiconsOutline::class);
                                         ->setTemplate('Magmodules_HyvaFeedbackCompanySR::widget/helper/stars.phtml')
                                         ->setData('svgSize', '18')
                                         ->setData('starColor', $starColor)
-                                        ->setData('percent', floatval($review['total']) / $reviewsMaxRating * 100)
+                                        ->setData('percent', floatval($review['total']) * 10)
                                         ->toHtml();
                                     ?>
                                 <?php endif;?>
