@@ -122,7 +122,7 @@ $heroicons = $viewModels->require(HeroiconsOutline::class);
                                     ->createBlock('Magento\Framework\View\Element\Template')
                                     ->setTemplate('Magmodules_HyvaFeedbackCompanySR::widget/helper/stars.phtml')
                                     ->setData('svgSize', '18')
-                                    ->setData('percent', floatval($review['total']) / $reviewsMaxRating * 100)
+                                    ->setData('percent', floatval($review['total']) * 10)
                                     ->toHtml();
                                 ?>
 
